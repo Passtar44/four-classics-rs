@@ -1,0 +1,11 @@
+[package]
+name = "four-classics-rs"
+version = "1.0.0"
+edition = "2021"
+description = "四大名著，已用 Rust 重写。"
+repository = "https://github.com/Passtar44/four-classics-rs"
+publish = false
+
+[[bin]]
+name = "chongxie"
+path = "src/main.rs"

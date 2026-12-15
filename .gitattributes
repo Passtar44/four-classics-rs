@@ -1,0 +1,2 @@
+# Preserve the bytes of each edition, including line endings.
+books/*.txt -text linguist-vendored whitespace=-trailing-space
